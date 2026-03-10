@@ -1,0 +1,41 @@
+# === Python 运行产生的文件 ===
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# === 虚拟环境与包管理 ===
+venv/
+.env/
+env/
+ENV/
+.venv/
+
+# === IDE 与编辑器产生的文件 ===
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# === 与用户具体环境绑定的文件及敏感数据 ===
+*.db
+*.sqlite
+*.sqlite3
+
+# === Windows 特殊文件 ===
+Thumbs.db
+Desktop.ini
+
+# === 本项目特有的临时或日志目录 ===
+logs/
+backups/
+temp/
+test.docx
+.gemini/
+
+# === 打包和发行版本 ===
+dist/
+build/
+*.exe
+*.spec
